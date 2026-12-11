@@ -1,0 +1,13 @@
+ultralytics
+flask
+opencv-python
+numpy
+pandas
+scikit-learn
+pytest
+requests
+tensorflow
+torch
+torchvision
+Pillow
+moviepy
